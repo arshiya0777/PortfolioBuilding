@@ -11,6 +11,7 @@ I am also developing my problem-solving, logical thinking and debugging abilitie
 
 ## Interests
 Interested in exploring computer science, building useful applications and improving my coding skills.
+I enjoy learning about new technologies, exploring creative ideas and understanding how software applications are developed.
 
 ## Goals
 To strengthen my programming foundation, work on meaningful projects and grow as a software developer.
