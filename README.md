@@ -3,6 +3,7 @@
 # My GitHub Portfolio
 
 Hello! I am Fathima Arshiya, a B.Tech Computer Science and Engineering student at REVA University. This repository documents my learning journey through the Portfolio Building course. It contains my programming activities, practical exercises and project work as I continue developing my technical and problem-solving skills.
+I am currently working on improving my programming knowledge and exploring different areas of computer science.
 
 ## Skills
 Currently learning programming fundamentals, Git, GitHub and software development tools.
