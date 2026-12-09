@@ -7,6 +7,7 @@ I am currently working on improving my programming knowledge and exploring diffe
 
 ## Skills
 Currently learning programming fundamentals, Git, GitHub and software development tools.
+I am also developing my problem-solving, logical thinking and debugging abilities.
 
 ## Interests
 Interested in exploring computer science, building useful applications and improving my coding skills.
