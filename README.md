@@ -19,3 +19,11 @@ My goal is to gain practical experience, develop strong technical skills and bui
 
 ## Projects
 This section will be updated with projects completed during my coursework.
+
+## Projects
+
+### Project 1 Name
+Brief 1–2 line description of what the project does and the technologies used.
+
+### Project 2 Name
+Brief 1–2 line description of what the project does and the technologies used.
