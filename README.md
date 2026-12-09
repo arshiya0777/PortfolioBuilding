@@ -15,6 +15,7 @@ I enjoy learning about new technologies, exploring creative ideas and understand
 
 ## Goals
 To strengthen my programming foundation, work on meaningful projects and grow as a software developer.
+My goal is to gain practical experience, develop strong technical skills and build projects that solve real-world problems.
 
 ## Projects
 This section will be updated with projects completed during my coursework.
