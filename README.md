@@ -1,2 +1,17 @@
-# PortfolioBuilding
-My programming activities and projects for Portfolio Building.
+
+
+# My GitHub Portfolio
+
+Hello! I am Fathima Arshiya, a B.Tech Computer Science and Engineering student at REVA University. This repository documents my learning journey through the Portfolio Building course. It contains my programming activities, practical exercises and project work as I continue developing my technical and problem-solving skills.
+
+## Skills
+Currently learning programming fundamentals, Git, GitHub and software development tools.
+
+## Interests
+Interested in exploring computer science, building useful applications and improving my coding skills.
+
+## Goals
+To strengthen my programming foundation, work on meaningful projects and grow as a software developer.
+
+## Projects
+This section will be updated with projects completed during my coursework.
